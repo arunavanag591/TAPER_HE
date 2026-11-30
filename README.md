@@ -6,7 +6,7 @@ TAPER-HE registers post-CODEX hematoxylin and eosin (H&E) images to CODEX images
 
 - [`alignment/taper_v2.py`](alignment/taper_v2.py) implements TAPER-HE. The two panel-specific `register_he_to_codex` scripts supply shared image, mask, and transform routines.
 - [`alignment/taper_benchmark.py`](alignment/taper_benchmark.py) scores the registration outputs and includes the PALOM, VALIS, and DeeperHistReg comparison code. [`alignment/taper_analysis.py`](alignment/taper_analysis.py) builds the cohort, analysis tables, and sensitivity summaries. These scripts use the original lab paths, comparator environments, and saved benchmark data.
-- [`Figure/`](Figure/) contains the four main and four supplementary manuscript figures in PNG and SVG. The microscopy panels are cropped paper illustrations. The underlying whole-slide images and per-region benchmark data are held separately.
+- [`Figure/`](Figure/) contains the four main and four supplementary manuscript figures in PNG and SVG. [`Figure/source/`](Figure/source/) contains their notebooks, build driver, and export helper. The microscopy panels are cropped paper illustrations. The underlying whole-slide images and per-region benchmark data are held separately.
 
 ## Register a single pair
 
