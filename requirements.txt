@@ -1,0 +1,11 @@
+# Registration and cohort metric dependencies, Python 3.12.
+numpy==2.3.5
+scipy==1.16.3
+scikit-image==0.26.0
+opencv-python-headless==4.13.0.92
+tifffile==2026.5.2
+imagecodecs==2026.1.14
+matplotlib==3.10.8
+SimpleITK==2.5.3
+pandas==2.3.3
+pyarrow==24.0.0
