@@ -1,5 +1,7 @@
 # TAPER-HE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836032.svg)](https://doi.org/10.5281/zenodo.24836032)
+
 TAPER-HE registers post-CODEX hematoxylin and eosin (H&E) images to CODEX images of the same tissue section. It uses tissue masks to propose global poses, refits the affine alignment using image tiles, and applies a continuous local correction when it passes checks on tissue agreement and deformation. The manuscript evaluates registration in 116 lupus nephritis biopsy regions from 53 patients.
 
 ## Software citation
